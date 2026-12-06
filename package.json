@@ -1,7 +1,7 @@
 {
   "devDependencies": {
-    "elm-codegen": "^0.3.0",
-    "elm-review": "^2.10.2"
+    "elm-codegen": "^0.6.3",
+    "elm-review": "^2.13.5"
   },
   "license": "MIT"
 }

@@ -46,6 +46,8 @@ app =
                         , height fill
                         , Theme.padding
                         , Background.color backgroundColor
+
+                        -- , Font.family [ Font.typeface "Papyrus" ]
                         , Font.color <| rgb255 0x27 0x28 0x1A
                         ]
                         (Theme.column [ width fill, height fill ]

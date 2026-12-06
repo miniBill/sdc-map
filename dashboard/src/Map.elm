@@ -215,7 +215,7 @@ viewPolygon points =
                 / k
 
         ( projected, count ) =
-            case List.map winkelTripelFlip points of
+            case List.map (winkelTripelFlip >> roundish2 1) points of
                 [] ->
                     ( [], 0 )
 
@@ -228,7 +228,7 @@ viewPolygon points =
                             else
                                 ( e
                                 , last :: acc
-                                , if roundish2 2 e == roundish2 2 last then
+                                , if roundish2 -1 e == roundish2 -1 last then
                                     countAcc
 
                                   else

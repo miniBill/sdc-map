@@ -30,7 +30,7 @@ main =
         { init = init
         , view =
             \model ->
-                Element.layout []
+                Element.layout [ Font.family [ Font.typeface "Papyrus" ] ]
                     (view model)
         , update = update
         , subscriptions = \_ -> Sub.none
